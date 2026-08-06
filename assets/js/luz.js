@@ -69,8 +69,11 @@
     '  col += douradoQuente * f1 * 0.60;',
     '  col += douradoPalido * f2 * 0.42;',
 
+    /* poeira NAO multiplica pelo brilho do feixe: se acoplasse, um grao caindo
+       bem no nucleo do feixe soma alem de 1.0 e a GPU corta pra branco solido —
+       um "pixel de erro" branco piscando. Mantemos ela numa faixa fixa e suave. */
     '  float po = poeira(p, t, 26.0) + poeira(p*1.7, t*1.3, 34.0)*0.7;',
-    '  col += douradoQuente * po * (f1+f2+0.10) * 1.1;',
+    '  col += douradoQuente * min(po, 1.0) * 0.30;',
 
     '  float brasa = exp(-pow(length(p - vec2(0.88,0.92))*1.5, 2.0));',
     '  col += vec3(0.55,0.10,0.08) * brasa * 0.16;',
