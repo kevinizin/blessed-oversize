@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BLESSED OVERSIZE — Streetwear Cristão | Manaus/AM</title>
+<meta name="description" content="Blessed Oversize: moda streetwear cristã de Manaus. Camisetas oversized premium e bonés com propósito. Fé, estilo e propósito em cada detalhe.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="BLESSED OVERSIZE — Vestindo a Graça">
+<meta property="og:description" content="Camisetas oversized premium e bonés com propósito. Manaus/AM.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23050505'/><path d='M44 18h12v22h22v12H56v30H44V52H22V40h22z' fill='%23D6A93B'/></svg>">
+</head>
+<body>
+
+<!-- ═══════════ ABERTURA ═══════════ -->
+<div class="abertura" id="abertura">
+  <div class="abertura__in">
+    <div class="abertura__cruz"><i></i><i></i></div>
+    <div class="abertura__marca">BLESSED</div>
+    <div class="abertura__sub">vestindo a graça</div>
+    <div class="abertura__barra"><i id="aberturaBarra"></i></div>
+  </div>
+</div>
+
+<canvas class="luz" id="luz" aria-hidden="true"></canvas>
+<div class="grao" aria-hidden="true"></div>
+<div class="progresso" id="progresso"></div>
+<div class="mira" id="mira" aria-hidden="true"></div>
+
+<!-- ═══════════ TOPO ═══════════ -->
+<header class="topo" id="topo">
+  <div class="wrap topo__in">
+    <a href="#inicio" class="marca">
+      <span class="marca__cruz">✝</span>
+      <span class="marca__txt">BLESSED<small>oversize</small></span>
+    </a>
+
+    <nav class="menu" id="menu">
+      <a href="#colecao">Coleção</a>
+      <a href="#tecido">A peça</a>
+      <a href="#kit">Kit</a>
+      <a href="#tamanhos">Tamanhos</a>
+      <a href="#familia">Família</a>
+    </nav>
+
+    <div class="topo__acoes">
+      <button class="sacola" id="sacolaBtn" aria-label="Abrir sacola">
+        <span>Sacola</span><i class="sacola__n" id="sacolaN">0</i>
+      </button>
+      <button class="hamburguer" id="hamburguer" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-mobile" id="menuMobile">
+  <a href="#colecao">Coleção</a>
+  <a href="#tecido">A peça</a>
+  <a href="#kit">Kit</a>
+  <a href="#tamanhos">Tamanhos</a>
+  <a href="#familia">Família</a>
+  <a href="#contato">Contato</a>
+</div>
+
+<main>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="inicio">
+  <div class="hero__foto" aria-hidden="true">
+    <img src="assets/produtos/camisa-best-friend.jpg" alt="">
+  </div>
+
+  <div class="wrap hero__in">
+    <p class="hero__eyebrow sobe">✝ Moda streetwear cristã · Manaus — AM</p>
+    <h1 class="hero__titulo">
+      <span class="linha"><span class="sobe" style="--d:.05s">VESTINDO</span></span>
+      <span class="linha"><span class="sobe" style="--d:.13s">A</span> <em class="sobe" style="--d:.18s">GRAÇA</em></span>
+    </h1>
+    <p class="hero__lead sobe" style="--d:.3s">
+      Oversized premium com propósito. A peça que você veste na rua,
+      na igreja e na foto — sem trocar quem você é no meio do caminho.
+    </p>
+    <div class="hero__botoes sobe" style="--d:.4s">
+      <a href="#colecao" class="btn btn--ouro">Ver a coleção</a>
+      <a href="#tecido" class="btn btn--linha">Sentir o tecido</a>
+    </div>
+    <ul class="hero__selos sobe" style="--d:.5s">
+      <li>Algodão 30.1 penteado</li>
+      <li>Modelagem oversized real</li>
+      <li>Entrega em Manaus</li>
+    </ul>
+  </div>
+
+  <div class="hero__rolar" aria-hidden="true"><span>role</span><i></i></div>
+</section>
+
+<!-- ═══════════ LETREIRO ═══════════ -->
+<div class="letreiro" aria-hidden="true"><div class="letreiro__fita" id="letreiro"></div></div>
+
+<!-- ═══════════ MANIFESTO ═══════════ -->
+<section class="capitulo">
+  <div class="wrap">
+    <p class="capitulo__num revela">I</p>
+    <p class="capitulo__versiculo revela" data-d="80">
+      “Portanto, quer comais, quer bebais ou façais outra coisa qualquer,
+      <em>fazei tudo para a glória de Deus.</em>”
+    </p>
+    <p class="capitulo__ref revela" data-d="160">1 Coríntios 10:31</p>
+    <div class="capitulo__regua revela" data-d="220"></div>
+    <p class="capitulo__texto revela" data-d="280">
+      A Blessed nasceu em Manaus com uma ideia simples: roupa de rua não precisa
+      brigar com fé. Cada peça carrega uma palavra que significa alguma coisa —
+      não é estampa bonita por acaso, é recado.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════ COLEÇÃO ═══════════ -->
+<section class="secao" id="colecao">
+  <div class="wrap">
+    <header class="secao__topo">
+      <h2 class="revela">A <em>coleção</em></h2>
+      <div class="filtros revela" id="filtros" data-d="80">
+        <button class="filtro on" data-f="todos">Tudo</button>
+        <button class="filtro" data-f="camisetas">Camisetas</button>
+        <button class="filtro" data-f="bones">Bonés</button>
+        <button class="filtro" data-f="kits">Kits</button>
+      </div>
+    </header>
+    <div class="vitrine" id="vitrine"></div>
+  </div>
+</section>
+
+<!-- ═══════════ TECIDO 3D ═══════════ -->
+<section class="secao tecido-sec" id="tecido">
+  <div class="wrap tecido__in">
+    <div class="tecido__palco">
+      <div class="palco" id="palco">
+        <div class="palco__dica"><i></i> arraste sobre o tecido</div>
+        <div class="palco__carregando">preparando o tecido…</div>
+      </div>
+    </div>
+    <div class="tecido__texto">
+      <p class="capitulo__num revela">II</p>
+      <h2 class="revela" data-d="60">O tecido <em>fala</em> antes de você</h2>
+      <p class="revela" data-d="140">
+        Malha 30.1 penteada, gramatura alta, ombro caído de verdade. Passa a mão
+        aqui do lado e sinta como ela se move — é assim que ela cai no corpo.
+      </p>
+      <ul class="tecido__lista revela" data-d="200">
+        <li><b>30.1</b><span>algodão penteado premium</span></li>
+        <li><b>Oversized</b><span>ombro caído, corpo largo</span></li>
+        <li><b>Silk</b><span>estampa que aguenta lavagem</span></li>
+        <li><b>P ao GG</b><span>grade completa</span></li>
+      </ul>
+      <div class="tecido__troca" id="tecidoTroca"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CRUZ DE PARTÍCULAS ═══════════ -->
+<section class="cruz-sec" id="cruz">
+  <canvas class="cruz-canvas" id="cruzCanvas" aria-hidden="true"></canvas>
+  <div class="wrap cruz__texto">
+    <p class="capitulo__num revela">III</p>
+    <p class="cruz__frase revela" data-d="80">
+      Cada peça sai daqui com uma palavra.<br><em>Ninguém veste um nome à toa.</em>
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════ KIT ═══════════ -->
+<section class="secao kit-sec" id="kit">
+  <div class="wrap">
+    <header class="secao__topo secao__topo--centro">
+      <p class="capitulo__num revela">IV</p>
+      <h2 class="revela" data-d="60">Monte seu <em>kit</em></h2>
+      <p class="secao__sub revela" data-d="120">
+        Uma camiseta + um boné por <b>R$ 139,90</b>. Economia de R$ 34,90 —
+        e sai embalado para presente.
+      </p>
+    </header>
+
+    <div class="kit revela">
+      <div class="kit__coluna">
+        <span class="kit__rotulo">1 · Escolha a camiseta</span>
+        <div class="kit__opcoes" id="kitCamisetas"></div>
+      </div>
+      <div class="kit__mais">+</div>
+      <div class="kit__coluna">
+        <span class="kit__rotulo">2 · Escolha o boné</span>
+        <div class="kit__opcoes" id="kitBones"></div>
+      </div>
+      <div class="kit__resumo">
+        <span class="kit__rotulo">Seu kit</span>
+        <p class="kit__itens" id="kitItens">Escolha as duas peças ao lado.</p>
+        <div class="kit__valores">
+          <s id="kitDe">R$ 174,80</s>
+          <b id="kitPreco">R$ 139,90</b>
+        </div>
+        <button class="btn btn--ouro btn--cheio" id="kitAdd" disabled>Adicionar o kit</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TAMANHOS ═══════════ -->
+<section class="secao" id="tamanhos">
+  <div class="wrap tamanhos__in">
+    <div class="tamanhos__texto">
+      <p class="capitulo__num revela">V</p>
+      <h2 class="revela" data-d="60">Qual é o <em>seu</em>?</h2>
+      <p class="revela" data-d="120">
+        Nossa modelagem já é larga — se você gosta de oversized na medida certa,
+        pega o seu tamanho normal. Se quiser <b>ainda mais folgado</b>, sobe um.
+      </p>
+      <p class="revela" data-d="180">
+        Na dúvida, chama no WhatsApp e manda sua altura e peso. A gente acerta
+        junto — trocar depois é chato pra nós dois.
+      </p>
+      <a class="btn btn--zap revela" data-d="240" id="zapTamanho" href="#" target="_blank" rel="noopener">Tirar dúvida de tamanho</a>
+    </div>
+
+    <div class="tabela revela" data-d="100">
+      <table>
+        <thead><tr><th>Tam</th><th>Largura</th><th>Altura</th><th>Serve bem em</th></tr></thead>
+        <tbody>
+          <tr><td>P</td><td>54 cm</td><td>72 cm</td><td>até 1,68 m</td></tr>
+          <tr><td>M</td><td>57 cm</td><td>74 cm</td><td>1,65 – 1,75 m</td></tr>
+          <tr><td>G</td><td>60 cm</td><td>76 cm</td><td>1,73 – 1,83 m</td></tr>
+          <tr><td>GG</td><td>63 cm</td><td>78 cm</td><td>1,80 m ou mais</td></tr>
+        </tbody>
+      </table>
+      <p class="tabela__nota">Medidas da peça deitada, com variação de ± 2 cm.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FAMÍLIA / FEEDBACKS ═══════════ -->
+<!-- ⚠️ TEXTOS DE EXEMPLO — troque pelos prints reais dos destaques do Instagram -->
+<section class="secao" id="familia">
+  <div class="wrap">
+    <header class="secao__topo">
+      <p class="capitulo__num revela">VI</p>
+      <h2 class="revela" data-d="60">Família <em>Blessed</em> <i class="marca-ex">exemplos</i></h2>
+    </header>
+    <div class="familia" id="familiaLista"></div>
+
+    <div class="eventos revela">
+      <div class="eventos__foto"><img src="assets/fotos/foto-07.jpg" alt="Blessed Oversize em evento em Manaus" loading="lazy"></div>
+      <div class="eventos__texto">
+        <span class="rotulo">Na rua com vocês</span>
+        <h3>A Blessed vai onde o povo está</h3>
+        <p>
+          Estivemos no Fruto Fiel do Ministério GAPA e em outros eventos da cidade —
+          levando as peças, conhecendo cliente pessoalmente e ouvindo o que vocês
+          querem ver na próxima coleção.
+        </p>
+        <a class="link-seta" href="https://instagram.com/blessed.oversize" target="_blank" rel="noopener">Ver no Instagram →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CHAMADA FINAL ═══════════ -->
+<section class="final" id="contato">
+  <div class="wrap final__in">
+    <p class="capitulo__num revela">✝</p>
+    <h2 class="revela" data-d="60">Escolheu a sua?</h2>
+    <p class="revela" data-d="120">
+      Manda no WhatsApp qual peça e qual tamanho. A gente confirma disponibilidade,
+      combina a entrega em Manaus e você veste no mesmo dia.
+    </p>
+    <div class="final__botoes revela" data-d="180">
+      <a class="btn btn--zap btn--g" id="zapFinal" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn--linha btn--g" href="https://instagram.com/blessed.oversize" target="_blank" rel="noopener">@blessed.oversize</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════ RODAPÉ ═══════════ -->
+<footer class="rodape">
+  <div class="wrap rodape__in">
+    <div class="rodape__marca">
+      <a href="#inicio" class="marca"><span class="marca__cruz">✝</span><span class="marca__txt">BLESSED<small>oversize</small></span></a>
+      <p>Moda streetwear cristã. Oversized premium, feito em Manaus para quem veste fé sem pedir licença.</p>
+    </div>
+    <div class="rodape__col">
+      <h4>Loja</h4>
+      <a href="#colecao" data-ir="camisetas">Camisetas</a>
+      <a href="#colecao" data-ir="bones">Bonés</a>
+      <a href="#kit">Kit camisa + boné</a>
+      <a href="#tamanhos">Tabela de tamanhos</a>
+    </div>
+    <div class="rodape__col">
+      <h4>A marca</h4>
+      <a href="#familia">Família Blessed</a>
+      <a href="#tecido">Sobre o tecido</a>
+      <a href="https://instagram.com/blessed.oversize" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="rodape__col">
+      <h4>Falar com a gente</h4>
+      <a id="zapRodape" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <span>Manaus — Amazonas</span>
+      <span>Entrega na cidade toda</span>
+      <span>Pix, cartão e dinheiro</span>
+    </div>
+  </div>
+  <div class="wrap rodape__barra">
+    <span>© <span id="ano"></span> Blessed Oversize · Manaus/AM</span>
+    <span>✝ Fé · Estilo · Propósito</span>
+  </div>
+</footer>
+
+<!-- ═══════════ SACOLA ═══════════ -->
+<div class="veu" id="veu"></div>
+<aside class="gaveta" id="gaveta" aria-label="Sacola">
+  <header class="gaveta__topo">
+    <h3>Sua sacola</h3>
+    <button class="fechar" id="gavetaFechar" aria-label="Fechar">✕</button>
+  </header>
+  <div class="gaveta__corpo" id="gavetaCorpo"></div>
+  <footer class="gaveta__pe">
+    <div class="gaveta__total"><span>Total</span><b id="totalTxt">R$ 0,00</b></div>
+    <button class="btn btn--ouro btn--cheio" id="fecharPedido" disabled>Fechar pedido</button>
+    <p class="gaveta__nota">Pagamento online desativado nesta versão. O pedido vai pronto pro WhatsApp.</p>
+  </footer>
+</aside>
+
+<!-- ═══════════ FICHA DO PRODUTO ═══════════ -->
+<div class="janela" id="ficha">
+  <div class="janela__fundo" data-fecha></div>
+  <div class="janela__caixa">
+    <button class="fechar janela__x" data-fecha aria-label="Fechar">✕</button>
+    <div class="ficha">
+      <div class="ficha__foto"><img id="fichaImg" alt=""></div>
+      <div class="ficha__info">
+        <span class="rotulo" id="fichaLinha"></span>
+        <h3 id="fichaNome"></h3>
+        <p class="ficha__versiculo"><span id="fichaFrase"></span><i id="fichaRef"></i></p>
+        <p class="ficha__sobre" id="fichaSobre"></p>
+        <ul class="ficha__detalhes" id="fichaDetalhes"></ul>
+        <div class="ficha__tam" id="fichaTam">
+          <span class="rotulo">Tamanho</span>
+          <div class="tams" id="fichaTams"></div>
+        </div>
+        <div class="ficha__preco"><b id="fichaPreco"></b><s id="fichaDe"></s></div>
+        <div class="ficha__acoes">
+          <button class="btn btn--ouro" id="fichaAdd">Colocar na sacola</button>
+          <a class="btn btn--zap" id="fichaZap" href="#" target="_blank" rel="noopener">Perguntar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ PEDIDO (DEMO) ═══════════ -->
+<div class="janela" id="pedido">
+  <div class="janela__fundo" data-fecha></div>
+  <div class="janela__caixa janela__caixa--estreita">
+    <button class="fechar janela__x" data-fecha aria-label="Fechar">✕</button>
+    <div class="pedido">
+      <span class="pedido__cruz">✝</span>
+      <h3>Seu pedido está pronto</h3>
+      <p>O pagamento online ainda não está ligado nesta versão do site. Seu pedido foi montado — é só mandar no WhatsApp que a gente confirma tudo.</p>
+      <div class="pedido__resumo" id="pedidoResumo"></div>
+      <a class="btn btn--zap btn--cheio" id="pedidoZap" href="#" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+      <button class="btn btn--linha btn--cheio" data-fecha>Continuar olhando</button>
+    </div>
+  </div>
+</div>
+
+<a class="zap-flutua" id="zapFlutua" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.53 3.68 1.45 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.32h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.94 1.35-.5.05-1.13.07-1.82-.11-.42-.11-.96-.29-1.65-.59-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.19-1.58-1.19-3.02 0-1.44.75-2.14 1.02-2.43.27-.29.59-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.15.31-.29.48l-.44.51c-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.14.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.14.27.09 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.68-.17 1.36Z"/></svg>
+</a>
+<div class="aviso" id="aviso"></div>
+
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/js/produtos.js"></script>
+<script src="assets/js/luz.js"></script>
+<script src="assets/js/tecido.js"></script>
+<script src="assets/js/cruz.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
